@@ -60,7 +60,20 @@ However if you want support my work further i have Patreon:
 
 ### Completed projects :
 
-#### Backend Powershell : 
+#### Android App : 
+###### 1). ![Floatshot](https://github.com/fardinbarashi/AppFloatShotAndroid) : 
+A small Android app, floating camera button to take sceenshots.
+![](https://github.com/fardinbarashi/AppFloatShotAndroid/blob/main/githubRepoContentDeleteIfYouWant/logo.jpg)
+
+###### 2) kcalender
+Log your traning, plan your meals with meals generator, adepts your meals to RDI, train togheter with friends. As a PT and company plan they training, meals create competition.
+https://play.google.com/store/apps/details?id=com.kcalender
+
+###### 3) MyPetstats : 
+Log your pets day, plan meals with meals splitter, Check vet prices in all europe. As company plan send offers directly to pet users. 
+https://play.google.com/store/apps/details?id=com.mypetstats
+
+###### Backend Powershell : 
 ###### 1)  ![TextTrace](https://github.com/fardinbarashi/psGuiTextTrace) : Search after content in text-files
 ![](https://raw.githubusercontent.com/fardinbarashi/psGuiTextTrace/refs/heads/main/githubRepoContentDeleteIfYouWant/IMG/texttracelogo.png) 
 ![](https://github.com/fardinbarashi/psGuiTextTrace/blob/main/githubRepoContentDeleteIfYouWant/IMG/1.jpg)
@@ -92,11 +105,6 @@ However if you want support my work further i have Patreon:
 ![](https://raw.githubusercontent.com/fardinbarashi/psAutoDocs/refs/heads/main/githubRepoContentDeleteIfYouWant/screenshots/svg/EntraID%20-%20Hub.jpg)
 ![](https://raw.githubusercontent.com/fardinbarashi/psAutoDocs/refs/heads/main/githubRepoContentDeleteIfYouWant/screenshots/svg/RBAC%20matrix%20roles%20x%20people%202.jpg)
 
-
----
-#### Android App : 
-###### 1). ![Floatshot](https://github.com/fardinbarashi/AppFloatShotAndroid) : A small Android app, floating camera button to take sceenshots.
-![](https://github.com/fardinbarashi/AppFloatShotAndroid/blob/main/githubRepoContentDeleteIfYouWant/logo.jpg)
 ---
 #### Backend C# : 
 ###### 1) 
